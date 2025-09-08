@@ -15,7 +15,7 @@ services:
     ports:
       - "5001:80"
     networks:
-      - fcg-network
+      - fiaptc-network
     depends_on:
       - sqlserver
     healthcheck:
@@ -39,7 +39,7 @@ services:
     ports:
       - "5002:80"
     networks:
-      - fcg-network
+      - fiaptc-network
     depends_on:
       - sqlserver
     healthcheck:
@@ -61,7 +61,7 @@ services:
     volumes:
       - sql_data:/var/opt/mssql
     networks:
-      - fcg-network
+      - fiaptc-network
 
   # Prometheus para coleta de métricas
   prometheus:
@@ -82,7 +82,7 @@ services:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
     networks:
-      - fcg-network
+      - fiaptc-network
 
   # Grafana para visualização de métricas
   grafana:
@@ -101,12 +101,12 @@ services:
       - "host.docker.internal:host-gateway"
     restart: unless-stopped
     networks:
-      - fcg-network
+      - fiaptc-network
     depends_on:
       - prometheus
 
 networks:
-  fcg-network:
+  fiaptc-network:
     driver: bridge
 
 volumes:

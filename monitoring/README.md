@@ -1,6 +1,6 @@
 # Monitoramento com Prometheus e Grafana para Microsserviços
 
-Este documento descreve a implementação de monitoramento para os microsserviços FCG usando Prometheus e Grafana.
+Este documento descreve a implementação de monitoramento para os microsserviços FIAPTC usando Prometheus e Grafana.
 
 ## Visão Geral
 

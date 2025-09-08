@@ -1,6 +1,6 @@
-# Projeto FCG (Microserviços)
+# Projeto FIAPTC (Microserviços)
 
-Este projeto contém os microsserviços da aplicação FCG, divididos em:
+Este projeto contém os microsserviços da aplicação FIAPTC, divididos em:
 
 - **Users API**: Gerenciamento de usuários e autenticação
 - **Games API**: Gerenciamento de jogos
@@ -8,7 +8,7 @@ Este projeto contém os microsserviços da aplicação FCG, divididos em:
 ## Estrutura do Projeto
 
 ```
-fcg/
+fiaptc/
 ├── games/             # Microsserviço de Jogos
 │   ├── src/           # Código fonte
 │   └── tests/         # Testes unitários
